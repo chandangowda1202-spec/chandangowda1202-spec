@@ -105,6 +105,14 @@ Seven repositories. Different ideas. One continuous journey of building.
 
 ---
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://brettterpstra.com/contrib/generate?username=YOUR_USERNAME&theme=dark&width=800">
+  <img alt="Contributions" src="https://brettterpstra.com/contrib/generate?username=YOUR_USERNAME&theme=light&width=800">
+</picture>   
+
+---
+
+
 <div align="center">
 <img src="./section-stats.svg" width="75%" />
 </div>
